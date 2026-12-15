@@ -18,7 +18,7 @@ Your task is to figure out why the issues exist and fix them!
 
 - Fix the bug in the application causing the title and content in the Note Modal to remain unchanged whenever the component's info prop changes.
 
-> 💡 HINT: The info prop is changed whenever you save a new note. Opening the Note Modal after saving a new note should have the title and content values cleared. Likewise, clicking edit on any existing note should show it's title and content in the Note Modal.
+> 💡 HINT: The info prop is changed whenever you save a new note. Opening the Note Modal after saving a new note should have the title and content values cleared. Likewise, clicking edit on any existing note should show its title and content in the Note Modal.
 
 - Do NOT rename any existing variables
 
